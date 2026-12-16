@@ -1,0 +1,65 @@
+# Deploys the site to GoDaddy cPanel hosting over FTPS.
+#
+# Safety:
+# - Never deletes files that this workflow did not upload. Files that exist only
+#   on the server (stats/.statspwd, logs, anything added in cPanel) are left alone.
+#   The action keeps a list of what it uploaded in .ftp-deploy-sync-state.json on
+#   the server, uploads only files that changed since the last run, and removes a
+#   file only if it uploaded it earlier and it was later deleted from this repo.
+# - Pushes to main run as a dry run (log only, nothing changes on the server)
+#   until the repository variable AUTO_DEPLOY is set to "true".
+# - "Run workflow" on the Actions tab deploys on demand; it defaults to a dry run.
+#
+# Needs repository secrets: FTP_SERVER, FTP_USERNAME, FTP_PASSWORD.
+# Optional repository variable FTP_SERVER_DIR (default "./") if the FTP account's
+# home folder is not the site root (for example "public_html/").
+name: Deploy to GoDaddy
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Dry run: only list what would change, upload nothing"
+        type: boolean
+        default: true
+
+concurrency:
+  group: deploy-production
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out site
+        uses: actions/checkout@v4
+
+      - name: Upload changed files over FTPS
+        uses: SamKirkland/FTP-Deploy-Action@v4.4.0
+        with:
+          server: ${{ secrets.FTP_SERVER }}
+          username: ${{ secrets.FTP_USERNAME }}
+          password: ${{ secrets.FTP_PASSWORD }}
+          protocol: ftps
+          port: 21
+          # GoDaddy's FTP certificate is issued to the host's server name,
+          # not ftp.whitneymorse.com, so strict certificate checks would fail.
+          security: loose
+          local-dir: ./
+          server-dir: ${{ vars.FTP_SERVER_DIR || './' }}
+          dry-run: ${{ (github.event_name == 'workflow_dispatch' && inputs.dry_run) || (github.event_name == 'push' && vars.AUTO_DEPLOY != 'true') }}
+          log-level: standard
+          timeout: 120000
+          exclude: |
+            **/.git*
+            **/.git*/**
+            .github/**
+            docs/**
+            README.md
+            CLAUDE.md
+            AGENTS.md
+            **/__MACOSX/**
+            **/.DS_Store
+            **/*.zip
