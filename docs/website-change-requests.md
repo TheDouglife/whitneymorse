@@ -69,4 +69,6 @@ Photographer: Ashleigh Ann Gardner. Cast: Whitney Morse* (Diana), Alex Jorth* (D
 ## Where the files are
 
 - Source emails (.eml) and the three files attached to them are in the project's shared files under `whitney-website-updates/`.
-- Google Drive folder: "Whitney Morse Website Updates 2025-2026" (the spreadsheet and file uploads are waiting on Drive storage space).
+- Google Drive folder "Whitney Morse Website Updates 2025-2026" holds the change-log Google Sheet, the 14 source emails, and the email attachments (resume PDF, Christmas Carol preview images).
+- Doug's "WhitneyMorse/videos" Drive folder already has the videos for #11, #12 and #14 (Maybe They're Magic, Lady Capulet and Cry It Out, Janice Take One/Two, Liddy). It also has IMG_7534.MOV, which may or may not be "Me and the Sky" (#13).
+- Still needed: the two new headshots (#10), the Pippin and Suite Surrender Dropbox photos copied somewhere permanent, and picks from the Christmas Carol Flickr album.
