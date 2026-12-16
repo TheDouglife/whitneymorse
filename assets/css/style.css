@@ -999,6 +999,33 @@ font-family: 'Cinzel', serif;
   line-height: 4vh;
 }
 /*
+ * Videos, On Camera & Resume
+ */
+.video-cards .card,
+.resume .card {
+  color:#FFF;
+}
+
+.video-cards .card-title,
+.resume .card-title {
+  font-family: 'Cinzel', serif;
+  color:#FFF;
+}
+
+.video-cards .card-body {
+  font-size: 1.7vh;
+}
+
+.resume .table {
+  color:#FFF;
+}
+
+.resume .table th,
+.resume .table td {
+  border-color: rgba(255,255,255,0.35);
+}
+
+/*
  * Show History
  */
 
