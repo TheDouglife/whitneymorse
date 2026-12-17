@@ -148,6 +148,7 @@ echo '<link rel="canonical" href="' . $pageCanonical . '">';
               <a href="./../../about.php" title="Who is Whitney Morse">bio</a>
               <a href="./../../production-photos.php" title="Whitney Morse Production Photos">production photos</a>
               <a href="./../../resume.php" title="Whitney Morse Resume">resume</a>
+              <a href="./../../headshots.php" title="Whitney Morse Headshots">headshots</a>
               <a href="./../../videos.php" title="Whitney Morse Videos">videos</a>
               <a href="./../../on-camera.php" title="Whitney Morse On Camera">on camera</a>
               <a href="./../../reviews.php" title="Whitney Morse Reviews">reviews</a>

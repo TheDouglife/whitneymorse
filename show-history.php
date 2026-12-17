@@ -22,6 +22,122 @@
                              <!-- Single Experience -->
                                <li>
                                   <div class="timeline_content">
+                                  <span>2026</span>
+                                     <h4>A Christmas Carol</h4>
+                                     <p>Whitney played Mrs. Cratchit, Mrs. Fezziwig and the Charity Collector at Orlando Shakes.</p>
+                                     <p class="mt-3"><a href="/shows/christmas-carol.php" title="A Christmas Carol Production Photos" class="btn btn-fancy">Production Photos <i class="fas fa-caret-square-right"></i></a></p>
+                                    </div>
+                               </li>
+                             <!-- Single Experience -->
+                               <li>
+                                  <div class="timeline_content">
+                                  <span>2025</span>
+                                     <h4>Next to Normal</h4>
+                                     <p>Whitney played Diana Goodman at The Studio Tierra Del Sol.</p>
+                                     <p class="mt-3"><a href="/shows/next-2-normal.php" title="Next to Normal Production Photos" class="btn btn-fancy">Production Photos <i class="fas fa-caret-square-right"></i></a></p>
+                                    </div>
+                               </li>
+                             <!-- Single Experience -->
+                               <li>
+                                  <div class="timeline_content">
+                                  <span>2025</span>
+                                     <h4>Suite Surrender</h4>
+                                     <p>Whitney played Claudia McFadden at The Studio Tierra Del Sol.</p>
+                                     <p class="mt-3"><a href="/shows/suite-surrender.php" title="Suite Surrender Production Photos" class="btn btn-fancy">Production Photos <i class="fas fa-caret-square-right"></i></a></p>
+                                    </div>
+                               </li>
+                             <!-- Single Experience -->
+                               <li>
+                                  <div class="timeline_content">
+                                  <span>2025</span>
+                                     <h4>Pippin</h4>
+                                     <p>Whitney played Fastrada at The Studio Tierra Del Sol.</p>
+                                     <p class="mt-3"><a href="/shows/pippin.php" title="Pippin Production Photos" class="btn btn-fancy">Production Photos <i class="fas fa-caret-square-right"></i></a></p>
+                                    </div>
+                               </li>
+                             <!-- Single Experience -->
+                               <li>
+                                  <div class="timeline_content">
+                                  <span>2024</span>
+                                     <h4>Cabaret</h4>
+                                     <p>Whitney played Fraulein Kost at The Studio Tierra Del Sol.</p>
+                                     <p class="mt-3"><a href="/shows/cabaret.php" title="Cabaret Production Photos" class="btn btn-fancy">Production Photos <i class="fas fa-caret-square-right"></i></a></p>
+                                    </div>
+                               </li>
+                             <!-- Single Experience -->
+                               <li>
+                                  <div class="timeline_content">
+                                  <span>2023</span>
+                                     <h4>'Til Death</h4>
+                                     <p>Whitney played Anne in the Off-Broadway premiere with Abingdon Theatre Company in New York City.</p>
+                                    </div>
+                               </li>
+                             <!-- Single Experience -->
+                               <li>
+                                  <div class="timeline_content">
+                                  <span>2023</span>
+                                     <h4>Unnecessary Farce</h4>
+                                     <p>Whitney played Karen Brown at The Studio Tierra Del Sol.</p>
+                                     <p class="mt-3"><a href="/shows/unnecessaryfarce.php" title="Unnecessary Farce Production Photos" class="btn btn-fancy">Production Photos <i class="fas fa-caret-square-right"></i></a></p>
+                                    </div>
+                               </li>
+                             <!-- Single Experience -->
+                               <li>
+                                  <div class="timeline_content">
+                                  <span>2022</span>
+                                     <h4>In the Next Room, or the Vibrator Play</h4>
+                                     <p>Whitney played Sabrina Daldry at The Studio Tierra Del Sol.</p>
+                                     <p class="mt-3"><a href="/shows/in-the-next-room.php" title="In the Next Room Production Photos" class="btn btn-fancy">Production Photos <i class="fas fa-caret-square-right"></i></a></p>
+                                    </div>
+                               </li>
+                             <!-- Single Experience -->
+                               <li>
+                                  <div class="timeline_content">
+                                  <span>2022</span>
+                                     <h4>It's Only Life</h4>
+                                     <p>Whitney performed at The Studio Tierra Del Sol.</p>
+                                     <p class="mt-3"><a href="/shows/its-only-life.php" title="Its Only Life Production Photos" class="btn btn-fancy">Production Photos <i class="fas fa-caret-square-right"></i></a></p>
+                                    </div>
+                               </li>
+                             <!-- Single Experience -->
+                               <li>
+                                  <div class="timeline_content">
+                                  <span>2022</span>
+                                     <h4>Beauty and the Beast</h4>
+                                     <p>Whitney played Mrs. Potts at The Garden Theatre.</p>
+                                     <p class="mt-3"><a href="/shows/beauty-and-the-beast.php" title="Beauty and the Beast Production Photos" class="btn btn-fancy">Production Photos <i class="fas fa-caret-square-right"></i></a></p>
+                                    </div>
+                               </li>
+                             <!-- Single Experience -->
+                               <li>
+                                  <div class="timeline_content">
+                                  <span>2022</span>
+                                     <h4>Urinetown</h4>
+                                     <p>Whitney played Penelope Pennywise at The Studio Tierra Del Sol.</p>
+                                     <p class="mt-3"><a href="/shows/urinetown.php" title="Urinetown Production Photos" class="btn btn-fancy">Production Photos <i class="fas fa-caret-square-right"></i></a></p>
+                                    </div>
+                               </li>
+                             <!-- Single Experience -->
+                               <li>
+                                  <div class="timeline_content">
+                                  <span>2021</span>
+                                     <h4>Elegies</h4>
+                                     <p>Whitney performed at The Studio Tierra Del Sol.</p>
+                                     <p class="mt-3"><a href="/shows/elegies.php" title="Elegies Production Photos" class="btn btn-fancy">Production Photos <i class="fas fa-caret-square-right"></i></a></p>
+                                    </div>
+                               </li>
+                             <!-- Single Experience -->
+                               <li>
+                                  <div class="timeline_content">
+                                  <span>2021</span>
+                                     <h4>9 to 5</h4>
+                                     <p>Whitney played Violet Newstead at The Sharon L. Morse Performing Arts Center.</p>
+                                     <p class="mt-3"><a href="/shows/9-to-5.php" title="9 to 5 Production Photos" class="btn btn-fancy">Production Photos <i class="fas fa-caret-square-right"></i></a></p>
+                                    </div>
+                               </li>
+                             <!-- Single Experience -->
+                               <li>
+                                  <div class="timeline_content">
                                   <span>2020</span>
                                      <h4>Candida</h4>
                                      <p>Whitney played Candida Morell at The Studio Tierra Del Sol.</p>
@@ -151,7 +267,7 @@
                                   <span>2018</span>
                                      <h4>The Last Five Years</h4>
                                      <p>Whitney played Cathy at The Studio Tierra Del Sol.</p>
-                                     <p class="mt-3"><a href="/shows/the-last-five-years.php" title="The Last Five Years Production Photos" class="btn btn-fancy">Production Photos <i class="fas fa-caret-square-right"></i></a></p>
+                                     <p class="mt-3"><a href="/shows/last-five-years.php" title="The Last Five Years Production Photos" class="btn btn-fancy">Production Photos <i class="fas fa-caret-square-right"></i></a></p>
                                     </div>
                                </li>
                                                <!-- Single Experience -->
