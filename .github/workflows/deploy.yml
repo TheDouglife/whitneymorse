@@ -65,6 +65,7 @@ jobs:
             echo "DRY RUN: listing what would be uploaded; nothing changes on the server."
           fi
           lftp -u "$FTP_USERNAME" --env-password "$FTP_SERVER" <<LFTP
+          set cmd:fail-exit yes
           set ftp:ssl-force true
           set ftp:ssl-protect-data true
           # GoDaddy's certificate is issued to the host's server name, not whitneymorse.com.
@@ -85,5 +86,5 @@ jobs:
             --exclude '(^|/)\.DS_Store$' \
             --exclude '\.zip$' \
             ./ "$SERVER_DIR"
-          bye
+
           LFTP
