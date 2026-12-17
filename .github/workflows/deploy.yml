@@ -1,11 +1,13 @@
-# Deploys the site to GoDaddy cPanel hosting over FTPS.
+# Deploys the site to GoDaddy cPanel hosting over FTPS, using lftp.
 #
 # Safety:
-# - Never deletes files that this workflow did not upload. Files that exist only
-#   on the server (stats/.statspwd, logs, anything added in cPanel) are left alone.
-#   The action keeps a list of what it uploaded in .ftp-deploy-sync-state.json on
-#   the server, uploads only files that changed since the last run, and removes a
-#   file only if it uploaded it earlier and it was later deleted from this repo.
+# - Never deletes anything on the server (lftp mirror runs without --delete).
+#   Files that exist only on the server (stats/.statspwd, logs, anything added
+#   in cPanel) are left alone.
+# - Uploads only files whose last git commit is newer than the server copy.
+#   File times are set from git history before the upload, so a re-run after
+#   a dropped connection skips files that already made it.
+# - lftp reconnects and retries when GoDaddy drops the connection.
 # - Pushes to main run as a dry run (log only, nothing changes on the server)
 #   until the repository variable AUTO_DEPLOY is set to "true".
 # - "Run workflow" on the Actions tab deploys on demand; it defaults to a dry run.
@@ -32,67 +34,56 @@ concurrency:
 jobs:
   deploy:
     runs-on: ubuntu-latest
+    timeout-minutes: 60
     steps:
       - name: Check out site
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set file times from git history
+        run: |
+          git ls-files -z | while IFS= read -r -d '' f; do
+            t=$(git log -1 --format=%ct -- "$f")
+            [ -n "$t" ] && touch -d "@$t" "$f"
+          done
+
+      - name: Install lftp
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq lftp
 
       - name: Upload changed files over FTPS
-        id: upload
-        continue-on-error: true
-        uses: SamKirkland/FTP-Deploy-Action@v4.4.0
-        with:
-          server: ${{ secrets.FTP_SERVER }}
-          username: ${{ secrets.FTP_USERNAME }}
-          password: ${{ secrets.FTP_PASSWORD }}
-          protocol: ftps
-          port: 21
-          # GoDaddy's FTP certificate is issued to the host's server name,
-          # not whitneymorse.com, so strict certificate checks would fail.
-          security: loose
-          local-dir: ./
-          server-dir: ${{ vars.FTP_SERVER_DIR || './' }}
-          dry-run: ${{ (github.event_name == 'workflow_dispatch' && inputs.dry_run) || (github.event_name == 'push' && vars.AUTO_DEPLOY != 'true') }}
-          log-level: standard
-          timeout: 600000
-          exclude: |
-            **/.git*
-            **/.git*/**
-            .github/**
-            docs/**
-            README.md
-            CLAUDE.md
-            AGENTS.md
-            **/__MACOSX/**
-            **/.DS_Store
-            **/*.zip
-
-      # GoDaddy sometimes drops the FTP connection during a long upload.
-      # Try once more; files already uploaded are simply overwritten.
-      - name: Retry upload if the first attempt failed
-        if: steps.upload.outcome == 'failure'
-        uses: SamKirkland/FTP-Deploy-Action@v4.4.0
-        with:
-          server: ${{ secrets.FTP_SERVER }}
-          username: ${{ secrets.FTP_USERNAME }}
-          password: ${{ secrets.FTP_PASSWORD }}
-          protocol: ftps
-          port: 21
-          # GoDaddy's FTP certificate is issued to the host's server name,
-          # not whitneymorse.com, so strict certificate checks would fail.
-          security: loose
-          local-dir: ./
-          server-dir: ${{ vars.FTP_SERVER_DIR || './' }}
-          dry-run: ${{ (github.event_name == 'workflow_dispatch' && inputs.dry_run) || (github.event_name == 'push' && vars.AUTO_DEPLOY != 'true') }}
-          log-level: standard
-          timeout: 600000
-          exclude: |
-            **/.git*
-            **/.git*/**
-            .github/**
-            docs/**
-            README.md
-            CLAUDE.md
-            AGENTS.md
-            **/__MACOSX/**
-            **/.DS_Store
-            **/*.zip
+        env:
+          FTP_SERVER: ${{ secrets.FTP_SERVER }}
+          FTP_USERNAME: ${{ secrets.FTP_USERNAME }}
+          LFTP_PASSWORD: ${{ secrets.FTP_PASSWORD }}
+          SERVER_DIR: ${{ vars.FTP_SERVER_DIR || './' }}
+          DRY_RUN: ${{ (github.event_name == 'workflow_dispatch' && inputs.dry_run) || (github.event_name == 'push' && vars.AUTO_DEPLOY != 'true') }}
+        run: |
+          extra=""
+          if [ "$DRY_RUN" = "true" ]; then
+            extra="--dry-run"
+            echo "DRY RUN: listing what would be uploaded; nothing changes on the server."
+          fi
+          lftp -u "$FTP_USERNAME" --env-password "$FTP_SERVER" <<LFTP
+          set ftp:ssl-force true
+          set ftp:ssl-protect-data true
+          # GoDaddy's certificate is issued to the host's server name, not whitneymorse.com.
+          set ssl:verify-certificate no
+          set net:timeout 30
+          set net:max-retries 20
+          set net:reconnect-interval-base 5
+          set net:reconnect-interval-max 60
+          set net:persist-retries 20
+          mirror --reverse --only-newer --parallel=2 --verbose $extra \
+            --exclude '^\.git' \
+            --exclude '(^|/)\.git' \
+            --exclude '^docs/' \
+            --exclude '^README\.md$' \
+            --exclude '^CLAUDE\.md$' \
+            --exclude '^AGENTS\.md$' \
+            --exclude '(^|/)__MACOSX/' \
+            --exclude '(^|/)\.DS_Store$' \
+            --exclude '\.zip$' \
+            ./ "$SERVER_DIR"
+          bye
+          LFTP
