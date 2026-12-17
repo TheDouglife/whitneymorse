@@ -22,42 +22,6 @@
                              <!-- Single Experience -->
                                <li>
                                   <div class="timeline_content">
-                                  <span>2026</span>
-                                     <h4>A Christmas Carol</h4>
-                                     <p>Whitney played Charity Collector, Mrs. Fezziwig and Mrs. Cratchit at Orlando Shakes.</p>
-                                     <p class="mt-3"><a href="/shows/a-christmas-carol.php" title="A Christmas Carol Production Photos" class="btn btn-fancy">Production Photos <i class="fas fa-caret-square-right"></i></a></p>
-                                    </div>
-                               </li>
-                             <!-- Single Experience -->
-                               <li>
-                                  <div class="timeline_content">
-                                  <span>2025</span>
-                                     <h4>Next to Normal</h4>
-                                     <p>Whitney played Diana at The Studio Theatre Tierra Del Sol.</p>
-                                     <p class="mt-3"><a href="/shows/next-2-normal.php" title="Next to Normal Production Photos" class="btn btn-fancy">Production Photos <i class="fas fa-caret-square-right"></i></a></p>
-                                    </div>
-                               </li>
-                             <!-- Single Experience -->
-                               <li>
-                                  <div class="timeline_content">
-                                  <span>2025</span>
-                                     <h4>Suite Surrender</h4>
-                                     <p>Whitney played Claudia McFadden at The Studio Theatre Tierra Del Sol.</p>
-                                     <p class="mt-3"><a href="/shows/suite-surrender.php" title="Suite Surrender Production Photos" class="btn btn-fancy">Production Photos <i class="fas fa-caret-square-right"></i></a></p>
-                                    </div>
-                               </li>
-                             <!-- Single Experience -->
-                               <li>
-                                  <div class="timeline_content">
-                                  <span>2025</span>
-                                     <h4>Pippin</h4>
-                                     <p>Whitney played Fastrada at The Studio Theatre Tierra Del Sol.</p>
-                                     <p class="mt-3"><a href="/shows/pippin.php" title="Pippin Production Photos" class="btn btn-fancy">Production Photos <i class="fas fa-caret-square-right"></i></a></p>
-                                    </div>
-                               </li>
-                             <!-- Single Experience -->
-                               <li>
-                                  <div class="timeline_content">
                                   <span>2020</span>
                                      <h4>Candida</h4>
                                      <p>Whitney played Candida Morell at The Studio Tierra Del Sol.</p>
