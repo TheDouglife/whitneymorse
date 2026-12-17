@@ -25,7 +25,7 @@
                                   <span>2026</span>
                                      <h4>A Christmas Carol</h4>
                                      <p>Whitney played Mrs. Cratchit, Mrs. Fezziwig and the Charity Collector at Orlando Shakes.</p>
-                                     <p class="mt-3"><a href="/shows/a-christmas-carol.php" title="A Christmas Carol Production Photos" class="btn btn-fancy">Production Photos <i class="fas fa-caret-square-right"></i></a></p>
+                                     <p class="mt-3"><a href="/shows/christmas-carol.php" title="A Christmas Carol Production Photos" class="btn btn-fancy">Production Photos <i class="fas fa-caret-square-right"></i></a></p>
                                     </div>
                                </li>
                              <!-- Single Experience -->
