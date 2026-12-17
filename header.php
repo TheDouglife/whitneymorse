@@ -113,6 +113,12 @@ echo '<link rel="canonical" href="' . $pageCanonical . '">';
   <h4>🎙 Latest News</h4>
   <div class="pt-3 featured-news pr-lg-4">
 
+      <h4 class="mt-4">Whitney Morse as Mrs. Cratchit in Orlando Shakes' "A CHRISTMAS CAROL"</h4>
+<p>Learn more about Whitney Morse as Charity Collector, Mrs. Fezziwig and Mrs. Cratchit in Orlando Shakes' 2026 production of "A CHRISTMAS CAROL"</p>
+<p><a href="https://orlandoshakes.org/show/carol26/" target="_new" class="btn btn-sassy">Learn More</a>
+
+
+
         <h4 class="mt-4">Whitney Morse as Diana in The Studio Theatre's "NEXT TO NORMAL"</h4>
 <p>Learn more and get your tickets to see Whitney Morse as Diana in The Studio Theatre's upcoming production of "NEXT TO NORMAL"</p>
 <p><a href="https://www.thesharonstudio.com/10-next-to-normal.html" target="_new" class="btn btn-sassy">Learn More</a>

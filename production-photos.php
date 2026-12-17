@@ -16,6 +16,16 @@
 
       <div class="row pt-3 mt-5 whitney-shows">
 
+            <div class="col-sm-4">
+            <div class="card">
+              <div class="card-img-caption">
+                <p class="card-text bg-dark-50 text-white">A Christmas Carol</p>
+                <a href="/shows/a-christmas-carol.php" title="Whitney Morse A Christmas Carol Production Photos">
+                <img src="/shows/gallery/a-christmas-carol/a-christmas-carol.jpg" alt="A Christmas Carol" class="img-fluid">
+                </a>
+    </div></div>
+            </div>
+
                   <div class="col-sm-4">
             <div class="card">
               <div class="card-img-caption">
@@ -32,6 +42,16 @@
                 <p class="card-text bg-dark-50 text-white">Suite Surrender</p>
                 <a href="/shows/suite-surrender.php" title="Whitney Morse Suite Surrender Production Photos">
                 <img src="/shows/gallery/suite-surrender/suite-surrender.jpg" alt="Suite Surrender" class="img-fluid">
+                </a>
+    </div></div>
+            </div>
+
+            <div class="col-sm-4">
+            <div class="card">
+              <div class="card-img-caption">
+                <p class="card-text bg-dark-50 text-white">Pippin</p>
+                <a href="/shows/pippin.php" title="Whitney Morse Pippin Production Photos">
+                <img src="/shows/gallery/pippin/pippin.jpg" alt="Pippin" class="img-fluid">
                 </a>
     </div></div>
             </div>
@@ -351,8 +371,8 @@
     <div class="card">
       <div class="card-img-caption">
         <p class="card-text bg-dark-50 text-white">Pippin</p>
-        <a href="/shows/pippin.php" title="Whitney Morse Columbia University Production Photos">
-        <img src="/shows/gallery/pippin/pippin.jpg" alt="Whitney Morse Pippin Production Photos" class="img-fluid">
+        <a href="/shows/pippin-2005.php" title="Whitney Morse Pippin (2005) Production Photos">
+        <img src="/shows/gallery/pippin-2005/pippin.jpg" alt="Whitney Morse Pippin Production Photos" class="img-fluid">
         </a>
 </div></div>
     </div>

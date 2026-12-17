@@ -16,6 +16,12 @@
       <div class="row">
       <div class="col-sm-6 pt-3 featured-news pr-lg-4">
       <h2>🎙 Featured News</h2>
+      <h4 class="mt-4">Whitney Morse as Mrs. Cratchit in Orlando Shakes' "A CHRISTMAS CAROL"</h4>
+<p>Learn more about Whitney Morse as Charity Collector, Mrs. Fezziwig and Mrs. Cratchit in Orlando Shakes' 2026 production of "A CHRISTMAS CAROL"</p>
+<p><a href="https://orlandoshakes.org/show/carol26/" target="_new" class="btn btn-sassy">Learn More</a>
+
+
+
       <h4 class="mt-4">Whitney Morse as Claudia McFadden in The Studio Theatre's "SUIT SURRENDER"</h4>
 <p>Learn more and get your tickets to see Whitney Morse as Claudia McFadden in The Studio Theatre's upcoming production of "SUIT SURRENDER"</p>
 <p><a href="https://www.thesharonstudio.com/10-suite-surrender.html" target="_new" class="btn btn-sassy">Read Article</a>
