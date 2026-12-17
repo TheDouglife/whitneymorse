@@ -1,7 +1,7 @@
 var folder = "gallery/beauty-and-the-beast/";
 
 $.ajax({
-    url : folder,
+    url : "/gallery-list.php?folder=" + encodeURIComponent(new URL(folder, location.href).pathname),
     success: function (data) {
         $(data).find("a").attr("href", function (i, val) {
             if( val.match(/\.(jpe?g|png|gif)$/) ) { 
