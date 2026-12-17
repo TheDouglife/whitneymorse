@@ -20,8 +20,8 @@
             <div class="card">
               <div class="card-img-caption">
                 <p class="card-text bg-dark-50 text-white">A Christmas Carol</p>
-                <a href="/shows/a-christmas-carol.php" title="Whitney Morse A Christmas Carol Production Photos">
-                <img src="/shows/gallery/a-christmas-carol/a-christmas-carol.jpg" alt="A Christmas Carol" class="img-fluid">
+                <a href="/shows/christmas-carol.php" title="Whitney Morse A Christmas Carol Production Photos">
+                <img src="/shows/gallery/christmas-carol/christmas-carol%20(21).jpg" alt="A Christmas Carol" class="img-fluid">
                 </a>
     </div></div>
             </div>

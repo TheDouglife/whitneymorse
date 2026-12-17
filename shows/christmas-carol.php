@@ -2,8 +2,8 @@
   // Define variables for SEO
   $pageTitle = 'Whitney Morse A Christmas Carol';
   $pageDescription = 'View the production photos for A Christmas Carol at Orlando Shakes featuring Whitney Morse as Mrs. Cratchit';
-  $pageCanonical = 'https://whitneymorse.com/shows/a-christmas-carol';
-  $page = "a-christmas-carol" ;
+  $pageCanonical = 'https://whitneymorse.com/shows/christmas-carol';
+  $page = "christmas-carol" ;
   // Include header file
   include('../header.php');
   ?>

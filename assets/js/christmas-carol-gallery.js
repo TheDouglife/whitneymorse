@@ -1,4 +1,4 @@
-var folder = "gallery/a-christmas-carol/";
+var folder = "gallery/christmas-carol/";
 
 $.ajax({
     url : folder,
